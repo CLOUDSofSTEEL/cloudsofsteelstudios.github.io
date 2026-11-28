@@ -50,22 +50,132 @@
             padding: 20px 20px 80px;
         }
 
-        .gallery-placeholder {
-            background: rgba(255, 255, 255, 0.03);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.05);
-            border-radius: 15px;
-            padding: 80px 20px;
-            margin: 40px auto 60px;
-            max-width: 800px;
-            color: #666;
-            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
-            transition: transform 0.3s ease;
+        /* Game Preview Cards */
+        .games {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+            max-width: 1000px;
+            margin: 40px auto 70px;
+            text-align: left;
         }
-        .gallery-placeholder:hover {
+        .game-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+        .game-card:hover {
             transform: translateY(-5px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-color: var(--accent);
+        }
+        .game-card.featured {
+            grid-column: 1 / -1;
+        }
+        .game-media {
+            position: relative;
+            aspect-ratio: 16 / 9;
+            background: linear-gradient(135deg, var(--accent) 0%, #0d0d12 75%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        .games.featured-wrap {
+            grid-template-columns: 1fr;
+            margin-bottom: 70px;
+        }
+        .game-card.featured .game-info {
+            padding: 26px 32px 32px;
+        }
+        .game-card.featured .game-info h3 {
+            font-size: 3.4em;
+        }
+        .game-card.featured .game-info p {
+            font-size: 1.05em;
+            max-width: 780px;
+        }
+        .section-title {
+            font-family: 'Teko', sans-serif;
+            font-size: 2.5em;
+            letter-spacing: 1px;
+            margin: 0;
+        }
+        .section-lead {
+            color: #aaaaaa;
+            max-width: 500px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+        .game-media span {
+            font-family: 'Teko', sans-serif;
+            font-weight: 700;
+            font-size: 3.2em;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: rgba(255, 255, 255, 0.22);
+            padding: 0 20px;
+            text-align: center;
+            line-height: 1;
+        }
+        .game-card.featured .game-media span {
+            font-size: 5.5em;
+        }
+        .game-media img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .game-info {
+            padding: 20px 24px 24px;
+        }
+        .game-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 10px;
+        }
+        .game-tag {
+            font-size: 0.7em;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 4px 10px;
+            border-radius: 3px;
+            color: #c7d0dc;
+            background: rgba(255, 255, 255, 0.07);
+        }
+        .game-tag.status {
+            color: #0d0d12;
+            background: var(--accent);
+        }
+        .game-info h3 {
+            font-family: 'Teko', sans-serif;
+            font-size: 2.2em;
+            font-weight: 700;
+            margin: 0;
+            color: #ffffff;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            line-height: 1.1;
+        }
+        .game-info p {
+            margin: 8px 0 0;
+            color: #aaaaaa;
+            font-size: 0.95em;
+            line-height: 1.6;
+        }
+        @media (max-width: 700px) {
+            h1 { font-size: 3.2em; }
+            .games { grid-template-columns: 1fr; }
+            .game-card.featured .game-info { padding: 20px 24px 24px; }
+            .game-card.featured .game-info h3 { font-size: 2.4em; }
+            .game-media span,
+            .game-card.featured .game-media span { font-size: 2.2em; letter-spacing: 2px; }
         }
 
         /* Newsletter Capture Card */
@@ -231,13 +341,99 @@
     </header>
 
     <div class="container animate-up delay-1">
-        <h2 style="font-family: 'Teko', sans-serif; font-size: 2.5em; letter-spacing: 1px;">Currently in Development</h2>
-        <p style="color: #aaaaaa; max-width: 500px; margin: 0 auto; line-height: 1.6;">
-            We are quietly forging something awesome. Check back soon for the first look at our project.
-        </p>
-        
-        <div class="gallery-placeholder animate-up delay-2">
-            [ Future Home for In-Engine Renders & Gameplay Gifs ]
+        <h2 class="section-title">Featured</h2>
+        <p class="section-lead">The game furthest along on the workbench.</p>
+
+        <div class="games featured-wrap animate-up delay-2">
+            <article class="game-card featured" style="--accent: #3182ce;">
+                <div class="game-media">
+                    <span>Upstarts</span>
+                    <img src="images/upstarts.jpg" alt="Upstarts screenshot" loading="lazy" onerror="this.remove()">
+                </div>
+                <div class="game-info">
+                    <div class="game-tags">
+                        <span class="game-tag status">Playable Build</span>
+                        <span class="game-tag">Card Game</span>
+                        <span class="game-tag">Deckbuilder</span>
+                        <span class="game-tag">Strategy</span>
+                    </div>
+                    <h3>Upstarts</h3>
+                    <p>A 3D card battler. You start as a brand-new crew in a city already run by rival gangs, cops and feds. Take turf block by block from the edge of town to its heart, and win cards from the crews you beat, so your deck becomes a mix nobody else plays. Money carries over between turns, every shot costs ammo, and anything that survives a shot fires back.</p>
+                </div>
+            </article>
+        </div>
+
+        <h2 class="section-title">Also in Development</h2>
+        <p class="section-lead">Four more games at earlier stages.</p>
+
+        <div class="games animate-up delay-2">
+            <article class="game-card" style="--accent: #c0392b;">
+                <div class="game-media">
+                    <span>After Red</span>
+                    <img src="images/after-red.jpg" alt="After Red screenshot" loading="lazy" onerror="this.remove()">
+                </div>
+                <div class="game-info">
+                    <div class="game-tags">
+                        <span class="game-tag status">Prototype</span>
+                        <span class="game-tag">Colony Sim</span>
+                        <span class="game-tag">City Builder</span>
+                        <span class="game-tag">Political Sim</span>
+                        <span class="game-tag">Working Title</span>
+                    </div>
+                    <h3>After Red</h3>
+                    <p>A colony simulator on a terraformed Mars, where permanent settlement is just beginning. Lay out roads and zones, approve what residents and businesses propose, and follow named families across generations as they take jobs, raise children and buy homes. You govern through law instead of direct orders: taxes, ownership and services are written rules your colonists can vote to change, including how they are governed at all.</p>
+                </div>
+            </article>
+            <article class="game-card" style="--accent: #d69e2e;">
+                <div class="game-media">
+                    <span>The Cut Counter</span>
+                    <img src="images/cut-counter.jpg" alt="The Cut Counter screenshot" loading="lazy" onerror="this.remove()">
+                </div>
+                <div class="game-info">
+                    <div class="game-tags">
+                        <span class="game-tag status">Prototype</span>
+                        <span class="game-tag">Woodworking Sim</span>
+                        <span class="game-tag">Business Sim</span>
+                        <span class="game-tag">Moddable</span>
+                        <span class="game-tag">Working Title</span>
+                    </div>
+                    <h3>The Cut Counter</h3>
+                    <p>Measure, cut, drill, stain and upholster wood into furniture, then set your own prices and haggle with customers. Start in your garage, then move your business to new locations in whatever order you like, buying new tools as you grow. The game is built for mods, so players can add their own locations, furniture, tools, wood types and shops.</p>
+                </div>
+            </article>
+            <article class="game-card" style="--accent: #805ad5;">
+                <div class="game-media">
+                    <span>Space RPG</span>
+                    <img src="images/space-rpg.jpg" alt="Space RPG screenshot" loading="lazy" onerror="this.remove()">
+                </div>
+                <div class="game-info">
+                    <div class="game-tags">
+                        <span class="game-tag status">Early Prototype</span>
+                        <span class="game-tag">Sci-Fi RPG</span>
+                        <span class="game-tag">Colony Building</span>
+                        <span class="game-tag">Exploration</span>
+                        <span class="game-tag">Working Title</span>
+                    </div>
+                    <h3>Space RPG</h3>
+                    <p>The biggest game on the workbench: a sci-fi RPG aiming for a full galaxy of planets to explore. You start on a frontier farm moon, helping your family build up their homestead. Repair your ship, head out to other worlds, take on settlers and shipmates, and found colonies you must supply and defend. Factions compete for your loyalty, and the paths you choose close off others.</p>
+                </div>
+            </article>
+            <article class="game-card" style="--accent: #319795;">
+                <div class="game-media">
+                    <span>Breakwater</span>
+                    <img src="images/breakwater.jpg" alt="Breakwater screenshot" loading="lazy" onerror="this.remove()">
+                </div>
+                <div class="game-info">
+                    <div class="game-tags">
+                        <span class="game-tag status">Early Build</span>
+                        <span class="game-tag">Superhero RPG</span>
+                        <span class="game-tag">Turn-Based Combat</span>
+                        <span class="game-tag">Team Management</span>
+                    </div>
+                    <h3>Breakwater</h3>
+                    <p>Houston, after the Rain. You play Reckon, a hero who wraps his fists in forcefields. He starts out alone and builds his own superhero organization out of his house. Recruit heroes, send them on missions, and fight each battle yourself in turn-based combat or let it play out, with injuries and permanent deaths on the line. Your choices decide who joins you, who walks away, and how the city sees your team.</p>
+                </div>
+            </article>
         </div>
 
         <div class="newsletter-card animate-up delay-3">
