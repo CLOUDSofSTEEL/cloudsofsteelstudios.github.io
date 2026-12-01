@@ -4,6 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Clouds of Steel Studios</title>
+    <meta name="description" content="Clouds of Steel Studios is an independent game studio. See what's in development: Upstarts, After Red, The Cut Counter, Space RPG and Breakwater.">
+    <link rel="canonical" href="https://cloudsofsteelstudios.com/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Clouds of Steel Studios">
+    <meta property="og:title" content="Clouds of Steel Studios">
+    <meta property="og:description" content="Independent game development. See the games on the workbench, starting with the crime card battler Upstarts.">
+    <meta property="og:url" content="https://cloudsofsteelstudios.com/">
+    <meta property="og:image" content="https://cloudsofsteelstudios.com/images/upstarts.jpg">
+    <meta property="og:image:width" content="1920">
+    <meta property="og:image:height" content="1080">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@Clouds_Of_Steel">
     
     <link rel="icon" type="image/png" href="favicon.png">
     
@@ -169,6 +182,21 @@
             font-size: 0.95em;
             line-height: 1.6;
         }
+        .game-media { text-decoration: none; }
+        .game-info h3 a { color: inherit; text-decoration: none; }
+        .game-info h3 a:hover { color: var(--accent); }
+        .game-more {
+            display: inline-block;
+            margin-top: 16px;
+            font-size: 0.8em;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            text-decoration: none;
+            color: var(--accent);
+            filter: brightness(1.35);
+        }
+        .game-more:hover { text-decoration: underline; }
         @media (max-width: 700px) {
             h1 { font-size: 3.2em; }
             .games { grid-template-columns: 1fr; }
@@ -341,15 +369,15 @@
     </header>
 
     <div class="container animate-up delay-1">
-        <h2 class="section-title">Featured</h2>
+        <h2 class="section-title" id="games">Featured</h2>
         <p class="section-lead">The game furthest along on the workbench.</p>
 
         <div class="games featured-wrap animate-up delay-2">
             <article class="game-card featured" style="--accent: #3182ce;">
-                <div class="game-media">
+                <a class="game-media" href="upstarts.html" aria-label="Upstarts: view game page">
                     <span>Upstarts</span>
                     <img src="images/upstarts.jpg" alt="Upstarts screenshot" loading="lazy" onerror="this.remove()">
-                </div>
+                </a>
                 <div class="game-info">
                     <div class="game-tags">
                         <span class="game-tag status">Playable Build</span>
@@ -357,8 +385,9 @@
                         <span class="game-tag">Deckbuilder</span>
                         <span class="game-tag">Strategy</span>
                     </div>
-                    <h3>Upstarts</h3>
+                    <h3><a href="upstarts.html">Upstarts</a></h3>
                     <p>A 3D card battler. You start as a brand-new crew in a city already run by rival gangs, cops and feds. Take turf block by block from the edge of town to its heart, and win cards from the crews you beat, so your deck becomes a mix nobody else plays. Money carries over between turns, every shot costs ammo, and anything that survives a shot fires back.</p>
+                    <a class="game-more" href="upstarts.html">View game &rarr;</a>
                 </div>
             </article>
         </div>
@@ -368,10 +397,10 @@
 
         <div class="games animate-up delay-2">
             <article class="game-card" style="--accent: #c0392b;">
-                <div class="game-media">
+                <a class="game-media" href="after-red.html" aria-label="After Red: view game page">
                     <span>After Red</span>
                     <img src="images/after-red.jpg" alt="After Red screenshot" loading="lazy" onerror="this.remove()">
-                </div>
+                </a>
                 <div class="game-info">
                     <div class="game-tags">
                         <span class="game-tag status">Prototype</span>
@@ -380,15 +409,16 @@
                         <span class="game-tag">Political Sim</span>
                         <span class="game-tag">Working Title</span>
                     </div>
-                    <h3>After Red</h3>
+                    <h3><a href="after-red.html">After Red</a></h3>
                     <p>A colony simulator on a terraformed Mars, where permanent settlement is just beginning. Lay out roads and zones, approve what residents and businesses propose, and follow named families across generations as they take jobs, raise children and buy homes. You govern through law instead of direct orders: taxes, ownership and services are written rules your colonists can vote to change, including how they are governed at all.</p>
+                    <a class="game-more" href="after-red.html">View game &rarr;</a>
                 </div>
             </article>
             <article class="game-card" style="--accent: #d69e2e;">
-                <div class="game-media">
+                <a class="game-media" href="cut-counter.html" aria-label="The Cut Counter: view game page">
                     <span>The Cut Counter</span>
                     <img src="images/cut-counter.jpg" alt="The Cut Counter screenshot" loading="lazy" onerror="this.remove()">
-                </div>
+                </a>
                 <div class="game-info">
                     <div class="game-tags">
                         <span class="game-tag status">Prototype</span>
@@ -397,15 +427,16 @@
                         <span class="game-tag">Moddable</span>
                         <span class="game-tag">Working Title</span>
                     </div>
-                    <h3>The Cut Counter</h3>
+                    <h3><a href="cut-counter.html">The Cut Counter</a></h3>
                     <p>Measure, cut, drill, stain and upholster wood into furniture, then set your own prices and haggle with customers. Start in your garage, then move your business to new locations in whatever order you like, buying new tools as you grow. The game is built for mods, so players can add their own locations, furniture, tools, wood types and shops.</p>
+                    <a class="game-more" href="cut-counter.html">View game &rarr;</a>
                 </div>
             </article>
             <article class="game-card" style="--accent: #805ad5;">
-                <div class="game-media">
+                <a class="game-media" href="space-rpg.html" aria-label="Space RPG: view game page">
                     <span>Space RPG</span>
                     <img src="images/space-rpg.jpg" alt="Space RPG screenshot" loading="lazy" onerror="this.remove()">
-                </div>
+                </a>
                 <div class="game-info">
                     <div class="game-tags">
                         <span class="game-tag status">Early Prototype</span>
@@ -414,15 +445,16 @@
                         <span class="game-tag">Exploration</span>
                         <span class="game-tag">Working Title</span>
                     </div>
-                    <h3>Space RPG</h3>
+                    <h3><a href="space-rpg.html">Space RPG</a></h3>
                     <p>The biggest game on the workbench: a sci-fi RPG aiming for a full galaxy of planets to explore. You start on a frontier farm moon, helping your family build up their homestead. Repair your ship, head out to other worlds, take on settlers and shipmates, and found colonies you must supply and defend. Factions compete for your loyalty, and the paths you choose close off others.</p>
+                    <a class="game-more" href="space-rpg.html">View game &rarr;</a>
                 </div>
             </article>
             <article class="game-card" style="--accent: #319795;">
-                <div class="game-media">
+                <a class="game-media" href="breakwater.html" aria-label="Breakwater: view game page">
                     <span>Breakwater</span>
                     <img src="images/breakwater.jpg" alt="Breakwater screenshot" loading="lazy" onerror="this.remove()">
-                </div>
+                </a>
                 <div class="game-info">
                     <div class="game-tags">
                         <span class="game-tag status">Early Build</span>
@@ -430,8 +462,9 @@
                         <span class="game-tag">Turn-Based Combat</span>
                         <span class="game-tag">Team Management</span>
                     </div>
-                    <h3>Breakwater</h3>
+                    <h3><a href="breakwater.html">Breakwater</a></h3>
                     <p>Houston, after the Rain. You play Reckon, a hero who wraps his fists in forcefields. He starts out alone and builds his own superhero organization out of his house. Recruit heroes, send them on missions, and fight each battle yourself in turn-based combat or let it play out, with injuries and permanent deaths on the line. Your choices decide who joins you, who walks away, and how the city sees your team.</p>
+                    <a class="game-more" href="breakwater.html">View game &rarr;</a>
                 </div>
             </article>
         </div>
