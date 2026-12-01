@@ -23,14 +23,33 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Teko:wght@500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/game.css">
+    <link rel="stylesheet" href="css/nav.css">
 </head>
 <body style="--accent: #805ad5;">
-    <nav class="topbar">
-        <a class="brand" href="index.html">Clouds of Steel Studios</a>
-        <a class="back" href="index.html#games">&larr; All Games</a>
+    <nav class="site-nav" aria-label="Main menu">
+        <div class="site-nav-inner">
+            <a class="site-brand" href="index.html">Clouds of Steel Studios</a>
+            <button class="site-nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-menu"><span></span><span></span><span></span></button>
+            <ul class="site-menu" id="site-menu">
+                <li class="has-sub">
+                    <a href="index.html#games" aria-current="true">Games</a>
+                    <ul class="site-sub">
+                        <li><a href="upstarts.html" style="--dot: #3182ce;">Upstarts</a></li>
+                        <li><a href="after-red.html" style="--dot: #c0392b;">After Red</a></li>
+                        <li><a href="cut-counter.html" style="--dot: #d69e2e;">The Cut Counter</a></li>
+                        <li><a href="space-rpg.html" style="--dot: #805ad5;" aria-current="page">Space RPG</a></li>
+                        <li><a href="breakwater.html" style="--dot: #319795;">Breakwater</a></li>
+                    </ul>
+                </li>
+                <li><a href="index.html#mailing-list">Mailing List</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a class="nav-cta" href="https://discord.gg/gpWx7CWbZj" target="_blank" rel="noopener">Discord</a></li>
+            </ul>
+        </div>
     </nav>
 
     <main>
+        <a class="back" href="index.html#games">&larr; All Games</a>
         <button class="shot hero" type="button" aria-label="Enlarge screenshot: On foot among the floating red rocks"><img src="images/space-rpg.jpg" alt="On foot among the floating red rocks"></button>
 
         <div class="tags">
@@ -96,6 +115,7 @@
         <a href="https://discord.gg/gpWx7CWbZj" target="_blank" rel="noopener">Discord</a>
     </footer>
 
+    <script src="js/nav.js"></script>
     <script src="js/lightbox.js"></script>
 </body>
 </html>

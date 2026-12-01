@@ -166,8 +166,30 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="css/nav.css">
 </head>
 <body>
+    <nav class="site-nav" aria-label="Main menu">
+        <div class="site-nav-inner">
+            <a class="site-brand" href="index.html">Clouds of Steel Studios</a>
+            <button class="site-nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-menu"><span></span><span></span><span></span></button>
+            <ul class="site-menu" id="site-menu">
+                <li class="has-sub">
+                    <a href="index.html#games">Games</a>
+                    <ul class="site-sub">
+                        <li><a href="upstarts.html" style="--dot: #3182ce;">Upstarts</a></li>
+                        <li><a href="after-red.html" style="--dot: #c0392b;">After Red</a></li>
+                        <li><a href="cut-counter.html" style="--dot: #d69e2e;">The Cut Counter</a></li>
+                        <li><a href="space-rpg.html" style="--dot: #805ad5;">Space RPG</a></li>
+                        <li><a href="breakwater.html" style="--dot: #319795;">Breakwater</a></li>
+                    </ul>
+                </li>
+                <li><a href="index.html#mailing-list">Mailing List</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+                <li><a class="nav-cta" href="https://discord.gg/gpWx7CWbZj" target="_blank" rel="noopener">Discord</a></li>
+            </ul>
+        </div>
+    </nav>
     <header class="animate-up">
         <h1>Contact Us</h1>
         <p class="subtitle">Join the Team or Reach Out</p>
@@ -208,5 +230,6 @@
             <a href="index.html" class="back-link">← Return to Homepage</a>
         </div>
     </div>
+    <script src="js/nav.js"></script>
 </body>
 </html>

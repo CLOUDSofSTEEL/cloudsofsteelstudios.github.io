@@ -9,25 +9,9 @@ body {
     min-height: 100vh;
 }
 a { color: inherit; }
-.topbar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 24px 20px;
-}
-.brand {
-    font-family: 'Teko', sans-serif;
-    font-weight: 700;
-    font-size: 1.7em;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    text-decoration: none;
-    color: #ffffff;
-}
 .back {
+    display: inline-block;
+    margin: 26px 0 18px;
     font-size: 0.8em;
     font-weight: 600;
     letter-spacing: 1.5px;
@@ -244,7 +228,6 @@ footer a:hover { color: #ffffff; }
 
 @media (max-width: 760px) {
     h1 { font-size: 2.5em; letter-spacing: 2px; overflow-wrap: anywhere; }
-    .brand { font-size: 1.25em; letter-spacing: 1px; }
     .cols { grid-template-columns: 1fr; gap: 26px; }
     .playable, .gallery { grid-template-columns: 1fr; }
     .newsletter-card { padding: 28px 20px; }
