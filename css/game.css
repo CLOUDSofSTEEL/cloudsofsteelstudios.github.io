@@ -54,9 +54,9 @@ main {
 }
 .tag.status { color: #0d0d12; background: var(--accent); }
 h1 {
-    font-family: 'Teko', sans-serif;
+    font-family: 'Oswald', sans-serif;
     font-weight: 700;
-    font-size: 4.5em;
+    font-size: 3.6em;
     line-height: 1;
     margin: 0;
     color: #ffffff;
@@ -64,9 +64,9 @@ h1 {
     letter-spacing: 3px;
 }
 h2 {
-    font-family: 'Teko', sans-serif;
+    font-family: 'Oswald', sans-serif;
     font-weight: 500;
-    font-size: 2em;
+    font-size: 1.6em;
     letter-spacing: 1px;
     text-transform: uppercase;
     color: #ffffff;
@@ -147,8 +147,8 @@ section { margin-top: 50px; }
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
 }
 .newsletter-card h3 {
-    font-family: 'Teko', sans-serif;
-    font-size: 2em;
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.6em;
     margin: 0 0 10px;
     color: #ffffff;
     letter-spacing: 1px;
@@ -227,7 +227,7 @@ footer a:hover { color: #ffffff; }
 .lightbox-close:hover { background: rgba(255, 255, 255, 0.2); }
 
 @media (max-width: 760px) {
-    h1 { font-size: 2.5em; letter-spacing: 2px; overflow-wrap: anywhere; }
+    h1 { font-size: 2em; letter-spacing: 2px; overflow-wrap: anywhere; }
     .cols { grid-template-columns: 1fr; gap: 26px; }
     .playable, .gallery { grid-template-columns: 1fr; }
     .newsletter-card { padding: 28px 20px; }

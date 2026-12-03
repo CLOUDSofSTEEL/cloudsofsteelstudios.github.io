@@ -23,16 +23,20 @@ html { scroll-behavior: smooth; }
     min-height: 64px;
 }
 .site-brand {
-    font-family: 'Teko', sans-serif;
+    font-family: 'Oswald', sans-serif;
     font-weight: 700;
-    font-size: 1.6em;
+    font-size: 1.28em;
     line-height: 1;
     letter-spacing: 2px;
     text-transform: uppercase;
     text-decoration: none;
     color: #ffffff;
-    padding-top: 4px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    white-space: nowrap;
 }
+.site-brand img { display: block; width: 34px; height: 34px; }
 .site-nav { transition: background-color 0.35s ease, border-color 0.35s ease, backdrop-filter 0.35s ease; }
 .site-brand { transition: opacity 0.35s ease, transform 0.35s ease; }
 /* Home page: the bar is clear at the very top, and the small studio name
@@ -149,7 +153,7 @@ html { scroll-behavior: smooth; }
 .site-nav.open .site-nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
 @media (max-width: 760px) {
-    .site-brand { font-size: 1.3em; letter-spacing: 1px; }
+    .site-brand { font-size: 1.04em; letter-spacing: 1px; }
     .site-nav-toggle { display: block; }
     .site-menu {
         display: none;
