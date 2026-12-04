@@ -45,7 +45,7 @@
     // ----- home page gallery -----
     function buildStrip(items) {
         var track = strip.querySelector('.mods-track');
-        var picks = items.filter(function (i) { return i.featured; })
+        var picks = items.filter(function (i) { return i.featured && !i.archived; })
             .sort(function (a, b) { return a.featured - b.featured; });
         picks.forEach(function (item) {
             var a = link('mods-tile', item);
@@ -92,13 +92,17 @@
 
     // ----- full page -----
     function buildPage(data) {
-        var items = data.items;
+        // Archived entries are older projects: they count toward the all-time total
+        // and are reached through the "Older mods & modpacks" link, but are not listed.
+        var allCf = data.items.filter(function (i) { return i.source === 'curseforge'; });
+        var older = data.items.filter(function (i) { return i.archived; });
+        var items = data.items.filter(function (i) { return !i.archived; });
         var cf = items.filter(function (i) { return i.source === 'curseforge'; });
-        var total = cf.reduce(function (s, i) { return s + (i.downloads || 0); }, 0);
+        var total = allCf.reduce(function (s, i) { return s + (i.downloads || 0); }, 0);
         var newest = items.slice().sort(function (a, b) { return new Date(b.updated) - new Date(a.updated); })[0];
 
         var stats = page.querySelector('.mods-stats');
-        [[num(total), 'Total downloads'],
+        [[num(total), 'All-time CurseForge downloads'],
          [String(cf.filter(function (i) { return i.kind === 'mod'; }).length), 'Minecraft mods'],
          [String(items.filter(function (i) { return i.kind === 'unity'; }).length), 'Unity assets'],
          [newest ? day(newest.updated) : '', 'Latest release']
@@ -164,6 +168,14 @@
             });
         }
         draw();
+
+        var olderLink = page.querySelector('[data-mods-older]');
+        if (olderLink && older.length) {
+            var years = older.map(function (i) { return new Date(i.updated).getUTCFullYear(); }).filter(function (y) { return !isNaN(y); });
+            var span = Math.min.apply(null, years) + ' to ' + Math.max.apply(null, years);
+            olderLink.querySelector('p').textContent = older.length + ' earlier projects from ' + span + ', still available on CurseForge.';
+            olderLink.hidden = false;
+        }
 
         var stamp = page.querySelector('[data-mods-refreshed]');
         if (stamp && data.refreshed) stamp.textContent = day(data.refreshed);
