@@ -69,7 +69,7 @@
         var more = el('a', 'mods-tile more');
         more.href = 'mods.html';
         more.appendChild(el('span', null, 'See all ' + items.length));
-        more.appendChild(el('small', null, 'Every mod, modpack and asset'));
+        more.appendChild(el('small', null, 'Every mod and asset'));
         track.appendChild(more);
 
         var prev = strip.querySelector('[data-mods-prev]');
@@ -100,7 +100,7 @@
         var stats = page.querySelector('.mods-stats');
         [[num(total), 'Total downloads'],
          [String(cf.filter(function (i) { return i.kind === 'mod'; }).length), 'Minecraft mods'],
-         [String(cf.filter(function (i) { return i.kind === 'modpack'; }).length), 'Modpacks'],
+         [String(items.filter(function (i) { return i.kind === 'unity'; }).length), 'Unity assets'],
          [newest ? day(newest.updated) : '', 'Latest release']
         ].forEach(function (s) {
             var box = el('div', 'mods-stat');
