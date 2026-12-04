@@ -365,6 +365,7 @@
         }
     </style>
     <link rel="stylesheet" href="css/nav.css">
+    <link rel="stylesheet" href="css/mods.css">
 </head>
 <body>
     <nav class="site-nav brand-hidden at-top" aria-label="Main menu">
@@ -382,6 +383,7 @@
                         <li><a href="breakwater.html" style="--dot: #319795;">Breakwater</a></li>
                     </ul>
                 </li>
+                <li><a href="mods.html">Mods &amp; Assets</a></li>
                 <li><a href="index.html#mailing-list">Mailing List</a></li>
                 <li><a href="contact.html">Contact</a></li>
                 <li><a class="nav-cta" href="https://discord.gg/CEyg8Suux7" target="_blank" rel="noopener">Discord</a></li>
@@ -493,6 +495,20 @@
                 </div>
             </article>
         </div>
+
+        <section class="mods-strip animate-up delay-3" data-mods-strip aria-label="Mods and assets">
+            <div class="mods-strip-head">
+                <div>
+                    <h2 class="section-title">Mods &amp; Assets</h2>
+                    <p class="section-lead">Already out: Minecraft mods, modpacks and Unity tools.</p>
+                </div>
+                <div class="mods-strip-nav">
+                    <button class="mods-arrow" type="button" data-mods-prev aria-label="Previous">&larr;</button>
+                    <button class="mods-arrow" type="button" data-mods-next aria-label="Next">&rarr;</button>
+                </div>
+            </div>
+            <div class="mods-track"></div>
+        </section>
 
         <div class="newsletter-card animate-up delay-3" id="mailing-list">
             <h3>Join the Mailing List</h3>
@@ -609,6 +625,7 @@
         });
     </script>
     <script src="js/nav.js"></script>
+    <script src="js/mods.js"></script>
 </body>
 </html>
 
