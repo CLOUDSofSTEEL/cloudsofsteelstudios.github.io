@@ -68,8 +68,8 @@
         });
         var more = el('a', 'mods-tile more');
         more.href = 'mods.html';
-        more.appendChild(el('span', null, 'See all ' + items.length));
-        more.appendChild(el('small', null, 'Every mod and asset'));
+        more.appendChild(el('span', null, 'Full list'));
+        more.appendChild(el('small', null, 'Downloads, versions and updates'));
         track.appendChild(more);
 
         var prev = strip.querySelector('[data-mods-prev]');
