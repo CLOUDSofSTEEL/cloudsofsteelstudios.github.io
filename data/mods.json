@@ -1,5 +1,5 @@
 {
-  "refreshed": "2026-12-04T23:20:00Z",
+  "refreshed": "2026-12-04T23:34:07.118Z",
   "items": [
     {
       "key": "cloudy-time",
@@ -29,8 +29,8 @@
       "version": "26.2",
       "loader": "NeoForge",
       "file": "foundry-0.1.1.jar",
-      "updated": "2026-11-29T07:11:42Z",
-      "created": "2026-09-11T07:43:09Z",
+      "updated": "2026-11-29T07:11:42.46Z",
+      "created": "2026-09-11T07:43:09.323Z",
       "featured": 2
     },
     {
@@ -47,8 +47,8 @@
       "version": "26.2",
       "loader": "NeoForge",
       "file": "cloudy_health-2.0.0.jar",
-      "updated": "2026-09-21T04:53:54Z",
-      "created": "2025-10-12T07:58:49Z",
+      "updated": "2026-09-21T04:53:54.73Z",
+      "created": "2025-10-12T07:58:49.337Z",
       "featured": 3
     },
     {
@@ -65,8 +65,8 @@
       "version": "26.2",
       "loader": "NeoForge",
       "file": "cloudy_armory-0.12.4.jar",
-      "updated": "2026-09-20T19:19:51Z",
-      "created": "2026-09-22T13:43:57Z",
+      "updated": "2026-09-20T19:19:51.963Z",
+      "created": "2026-09-22T13:43:57.613Z",
       "featured": 4
     },
     {
@@ -83,8 +83,8 @@
       "version": "26.2",
       "loader": "NeoForge",
       "file": "villager-bounties-0.1.0.jar",
-      "updated": "2026-09-13T00:34:29Z",
-      "created": "2026-09-14T11:19:38Z",
+      "updated": "2026-09-13T00:34:29.23Z",
+      "created": "2026-09-14T11:19:38.13Z",
       "featured": 5
     },
     {
@@ -101,8 +101,8 @@
       "version": "1.21.1",
       "loader": "NeoForge",
       "file": "oddments-1.21.1-1.0.0.jar",
-      "updated": "2026-07-30T22:44:48Z",
-      "created": "2026-07-31T08:58:44Z",
+      "updated": "2026-07-30T22:44:48.993Z",
+      "created": "2026-07-31T08:58:44.227Z",
       "featured": 6
     },
     {
@@ -119,8 +119,8 @@
       "version": "1.20.1",
       "loader": "Forge",
       "file": "Cloudy Creations-V1.zip",
-      "updated": "2025-11-02T01:13:52Z",
-      "created": "2025-11-02T09:16:28Z",
+      "updated": "2025-11-02T01:13:52.76Z",
+      "created": "2025-11-02T09:16:28.067Z",
       "archived": true
     },
     {
@@ -137,8 +137,8 @@
       "version": "1.20.1",
       "loader": "Forge",
       "file": "CloudWars- Tech VS Magic-V3.5.zip",
-      "updated": "2025-10-16T04:55:13Z",
-      "created": "2025-10-06T07:05:03Z",
+      "updated": "2025-10-16T04:55:13.07Z",
+      "created": "2025-10-06T07:05:03.7Z",
       "archived": true
     },
     {
@@ -155,8 +155,8 @@
       "version": "1.20.1",
       "loader": "Forge",
       "file": "cloudy_core-1.0.0-forge-1.20.1.jar",
-      "updated": "2025-10-12T02:02:39Z",
-      "created": "2025-10-12T07:59:56Z",
+      "updated": "2025-10-12T02:02:39.147Z",
+      "created": "2025-10-12T07:59:56.473Z",
       "archived": true
     },
     {
@@ -166,15 +166,15 @@
       "id": 1347404,
       "path": "minecraft/modpacks/cloudcraft-modpack",
       "title": "CloudCraft ModPack",
-      "summary": "A Create-based pack featuring MineColonies, ProjectE and more, plus combat mods and new mobs to fight.",
+      "summary": "A Create-based pack , featuring MineColonies, ProjectE, and  Refined Storage, as well as combat enhancing mods and new mobs to fight.",
       "url": "https://www.curseforge.com/minecraft/modpacks/cloudcraft-modpack",
       "thumb": "https://media.forgecdn.net/avatars/thumbnails/1442/339/256/256/638935101632690204.png",
       "downloads": 1169,
       "version": "1.21.1",
       "loader": "NeoForge",
       "file": "CloudCraft-V2.zip",
-      "updated": "2025-09-21T03:38:56Z",
-      "created": "2025-09-15T13:17:54Z",
+      "updated": "2025-09-21T03:38:56.98Z",
+      "created": "2025-09-15T13:17:54.917Z",
       "archived": true
     },
     {
@@ -184,15 +184,15 @@
       "id": 1108880,
       "path": "minecraft/mc-mods/butch-mob-drops-reimagined",
       "title": "Butch - Mob Drops Reimagined",
-      "summary": "Butch overhauls mob drops to be more lucrative and adds more uses for some lesser used mobs.",
+      "summary": "Butch overhauls the mob drops of various mobs to be more involved but more lucrative and adds more uses to some lesser used mobs.",
       "url": "https://www.curseforge.com/minecraft/mc-mods/butch-mob-drops-reimagined",
       "thumb": "https://media.forgecdn.net/avatars/thumbnails/1086/215/256/256/638628150306190238.jpg",
       "downloads": 114,
       "version": "1.20.6",
       "loader": "NeoForge",
       "file": "butch-1.0.0-neoforge-1.20.6.jar",
-      "updated": "2024-09-24T22:52:45Z",
-      "created": "2024-09-25T13:04:01Z",
+      "updated": "2024-09-24T22:52:45.68Z",
+      "created": "2024-09-25T13:04:01.62Z",
       "archived": true
     },
     {
@@ -202,15 +202,15 @@
       "id": 929883,
       "path": "minecraft/modpacks/darkest-days",
       "title": "Darkest Days",
-      "summary": "Dynamic weather, sophisticated crafting and dark magics.",
+      "summary": "Darkest Days challenges you with harsh survival elements, dynamic weather, sophisticated crafting, dark magics, and a full arsenal of firearms.",
       "url": "https://www.curseforge.com/minecraft/modpacks/darkest-days",
       "thumb": "https://media.forgecdn.net/avatars/thumbnails/923/185/256/256/638389543481880392.png",
       "downloads": 240,
       "version": "1.18.2",
       "loader": "Forge",
       "file": "Darkest Days-0.5.zip",
-      "updated": "2023-10-30T02:41:23Z",
-      "created": "2023-10-30T13:11:13Z",
+      "updated": "2023-10-30T02:41:23.737Z",
+      "created": "2023-10-30T13:11:13.333Z",
       "archived": true
     },
     {
@@ -227,8 +227,8 @@
       "version": "1.19.2",
       "loader": "Forge",
       "file": "SimpleSatchel-1_0.jar",
-      "updated": "2022-11-08T03:15:19Z",
-      "created": "2022-11-08T09:21:19Z",
+      "updated": "2022-11-08T03:15:19.647Z",
+      "created": "2022-11-08T09:21:19.74Z",
       "archived": true
     },
     {
@@ -245,8 +245,9 @@
       "version": "1.18.2",
       "loader": "Forge",
       "file": "Empire - Minecolonies 1.18.2.zip",
-      "updated": "2022-05-27T00:00:00Z",
-      "archived": true
+      "updated": "2022-05-27T20:52:42.76Z",
+      "archived": true,
+      "created": "2020-11-05T22:48:52.68Z"
     },
     {
       "key": "shop-blocks-coins",
@@ -262,8 +263,8 @@
       "version": "1.18.2",
       "loader": "",
       "file": "ShopBlocks1_2.jar",
-      "updated": "2022-05-26T23:36:15Z",
-      "created": "2022-05-22T08:38:55Z",
+      "updated": "2022-05-26T23:36:15.19Z",
+      "created": "2022-05-22T08:38:55.52Z",
       "archived": true
     },
     {
@@ -280,8 +281,8 @@
       "version": "1.16.5",
       "loader": "Forge",
       "file": "Categorically-1.2.zip",
-      "updated": "2022-05-26T18:48:38Z",
-      "created": "2022-05-18T11:22:25Z",
+      "updated": "2022-05-26T18:48:38.107Z",
+      "created": "2022-05-18T11:22:25.253Z",
       "archived": true
     },
     {
@@ -298,8 +299,8 @@
       "version": "1.16.3",
       "loader": "Fabric",
       "file": "foundation-1.0.0.jar",
-      "updated": "2020-10-19T06:43:21Z",
-      "created": "2020-10-19T17:58:44Z",
+      "updated": "2020-10-19T06:43:21.44Z",
+      "created": "2020-10-19T17:58:44.523Z",
       "archived": true
     },
     {
@@ -316,8 +317,9 @@
       "version": "1.12.2",
       "loader": "",
       "file": "Seeds 1.12.2-1.2.0.zip",
-      "updated": "2020-10-15T00:00:00Z",
-      "archived": true
+      "updated": "2020-10-15T01:36:50.023Z",
+      "archived": true,
+      "created": "2020-10-09T18:47:54.773Z"
     },
     {
       "key": "wasteland-herbalist",
@@ -333,8 +335,8 @@
       "version": "1.12.2",
       "loader": "",
       "file": "Wasteland Herbalist-0.01.zip",
-      "updated": "2019-03-03T06:36:48Z",
-      "created": "2019-03-04T05:22:04Z",
+      "updated": "2019-03-03T06:36:48.657Z",
+      "created": "2019-03-04T05:22:04.21Z",
       "archived": true
     },
     {
@@ -351,8 +353,8 @@
       "version": "1.10.2",
       "loader": "",
       "file": "Aoru-1.0.zip",
-      "updated": "2017-08-23T20:03:20Z",
-      "created": "2017-08-23T20:26:30Z",
+      "updated": "2017-08-23T20:03:20.623Z",
+      "created": "2017-08-23T20:26:30.677Z",
       "archived": true
     },
     {
@@ -369,8 +371,8 @@
       "version": "1.10.2",
       "loader": "",
       "file": "OrbTech B0.2-1.0.zip",
-      "updated": "2017-08-07T01:16:53Z",
-      "created": "2017-08-06T17:14:04Z",
+      "updated": "2017-08-07T01:16:53.3Z",
+      "created": "2017-08-06T17:14:04.69Z",
       "archived": true
     },
     {
@@ -387,8 +389,8 @@
       "version": "1.7.10",
       "loader": "",
       "file": "Refugee to Regent Starter Pack-1.0.1.zip",
-      "updated": "2016-08-31T06:06:43Z",
-      "created": "2016-08-30T08:21:00Z",
+      "updated": "2016-08-31T06:06:43.197Z",
+      "created": "2016-08-30T08:21:00.11Z",
       "archived": true
     },
     {
@@ -405,8 +407,9 @@
       "version": "1.7.10",
       "loader": "",
       "file": "Ultimate Island Quest-0.1.zip",
-      "updated": "2016-08-22T00:00:00Z",
-      "archived": true
+      "updated": "2016-08-22T04:39:26.133Z",
+      "archived": true,
+      "created": "2016-08-22T04:40:43.297Z"
     }
   ]
 }
