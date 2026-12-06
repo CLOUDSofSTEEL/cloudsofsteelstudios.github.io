@@ -4,14 +4,17 @@
     box.className = 'lightbox';
     box.setAttribute('role', 'dialog');
     box.setAttribute('aria-label', 'Enlarged screenshot');
-    box.innerHTML = '<button class="lightbox-close" type="button" aria-label="Close">&times;</button><img alt="">';
+    box.innerHTML = '<button class="lightbox-close" type="button" aria-label="Close">&times;</button><figure><img alt=""><figcaption></figcaption></figure>';
     document.body.appendChild(box);
     var big = box.querySelector('img');
+    var cap = box.querySelector('figcaption');
     var opener = null;
 
     function open(img, from) {
-        big.src = img.currentSrc || img.src;
+        // Thumbnails carry the full-size file in data-full and their caption in data-caption.
+        big.src = from.dataset.full || img.currentSrc || img.src;
         big.alt = img.alt;
+        cap.textContent = from.dataset.caption || '';
         box.classList.add('open');
         document.body.style.overflow = 'hidden';
         opener = from;
