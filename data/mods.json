@@ -1,5 +1,5 @@
 {
-  "refreshed": "2026-12-10T00:12:23.098Z",
+  "refreshed": "2026-12-11T02:44:52.726Z",
   "items": [
     {
       "key": "cloudy-time",
@@ -97,7 +97,7 @@
       "summary": "Small, delightful curios to find while exploring.",
       "url": "https://www.curseforge.com/minecraft/mc-mods/oddments",
       "thumb": "https://media.forgecdn.net/avatars/thumbnails/1953/741/256/256/639210480133981832.png",
-      "downloads": 339,
+      "downloads": 340,
       "version": "1.21.1",
       "loader": "NeoForge",
       "file": "oddments-1.21.1-1.0.0.jar",
@@ -169,7 +169,7 @@
       "summary": "A Create-based pack , featuring MineColonies, ProjectE, and  Refined Storage, as well as combat enhancing mods and new mobs to fight.",
       "url": "https://www.curseforge.com/minecraft/modpacks/cloudcraft-modpack",
       "thumb": "https://media.forgecdn.net/avatars/thumbnails/1442/339/256/256/638935101632690204.png",
-      "downloads": 1183,
+      "downloads": 1185,
       "version": "1.21.1",
       "loader": "NeoForge",
       "file": "CloudCraft-V2.zip",
@@ -241,7 +241,7 @@
       "summary": "A Lightweight modpack focused around expanding your empire with Minecolonies.",
       "url": "https://www.curseforge.com/minecraft/modpacks/empire-minecolonies-modpack",
       "thumb": "https://media.forgecdn.net/avatars/thumbnails/351/34/256/256/637504866217828671.png",
-      "downloads": 15769,
+      "downloads": 15775,
       "version": "1.18.2",
       "loader": "Forge",
       "file": "Empire - Minecolonies 1.18.2.zip",
@@ -259,7 +259,7 @@
       "summary": "A simple shop block and coin mod. Currently meant to be used with other mods.",
       "url": "https://www.curseforge.com/minecraft/mc-mods/shop-blocks-coins",
       "thumb": "https://media.forgecdn.net/avatars/thumbnails/549/670/256/256/637887329055617280.png",
-      "downloads": 11315,
+      "downloads": 11318,
       "version": "1.18.2",
       "loader": "",
       "file": "ShopBlocks1_2.jar",
