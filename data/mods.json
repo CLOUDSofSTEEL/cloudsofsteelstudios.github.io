@@ -1,5 +1,5 @@
 {
-  "refreshed": "2026-12-19T15:18:08.707Z",
+  "refreshed": "2026-12-20T15:18:32.551Z",
   "items": [
     {
       "key": "cloudy-time",
@@ -97,7 +97,7 @@
       "summary": "Small, delightful curios to find while exploring.",
       "url": "https://www.curseforge.com/minecraft/mc-mods/oddments",
       "thumb": "https://media.forgecdn.net/avatars/thumbnails/1953/741/256/256/639210480133981832.png",
-      "downloads": 349,
+      "downloads": 350,
       "version": "1.21.1",
       "loader": "NeoForge",
       "file": "oddments-1.21.1-1.0.0.jar",
