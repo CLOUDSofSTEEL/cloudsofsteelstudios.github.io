@@ -1,5 +1,5 @@
 {
-  "refreshed": "2026-12-31T17:19:50.450Z",
+  "refreshed": "2027-01-01T17:35:12.459Z",
   "items": [
     {
       "key": "cloudy-time",
@@ -97,7 +97,7 @@
       "summary": "Small, delightful curios to find while exploring.",
       "url": "https://www.curseforge.com/minecraft/mc-mods/oddments",
       "thumb": "https://media.forgecdn.net/avatars/thumbnails/1953/741/256/256/639210480133981832.png",
-      "downloads": 360,
+      "downloads": 361,
       "version": "1.21.1",
       "loader": "NeoForge",
       "file": "oddments-1.21.1-1.0.0.jar",
@@ -133,7 +133,7 @@
       "summary": "Tech and magic collide in a world of exploration, conflict, and community.",
       "url": "https://www.curseforge.com/minecraft/modpacks/cloudwars-tech-vs-magic",
       "thumb": "https://media.forgecdn.net/avatars/thumbnails/1468/81/256/256/638952777948914811.png",
-      "downloads": 149,
+      "downloads": 150,
       "version": "1.20.1",
       "loader": "Forge",
       "file": "CloudWars- Tech VS Magic-V3.5.zip",
@@ -169,7 +169,7 @@
       "summary": "A Create-based pack , featuring MineColonies, ProjectE, and  Refined Storage, as well as combat enhancing mods and new mobs to fight.",
       "url": "https://www.curseforge.com/minecraft/modpacks/cloudcraft-modpack",
       "thumb": "https://media.forgecdn.net/avatars/thumbnails/1442/339/256/256/638935101632690204.png",
-      "downloads": 1231,
+      "downloads": 1233,
       "version": "1.21.1",
       "loader": "NeoForge",
       "file": "CloudCraft-V2.zip",
@@ -241,7 +241,7 @@
       "summary": "A Lightweight modpack focused around expanding your empire with Minecolonies.",
       "url": "https://www.curseforge.com/minecraft/modpacks/empire-minecolonies-modpack",
       "thumb": "https://media.forgecdn.net/avatars/thumbnails/351/34/256/256/637504866217828671.png",
-      "downloads": 15850,
+      "downloads": 15853,
       "version": "1.18.2",
       "loader": "Forge",
       "file": "Empire - Minecolonies 1.18.2.zip",
